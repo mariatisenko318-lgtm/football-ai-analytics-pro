@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d18">
+<title>FOOTBALL AI ANALYTICS PRO</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090d18;color:#edf2ff;font-family:Arial,sans-serif}
+header{padding:22px;background:#111a2b;border-bottom:1px solid #26334a}
+.logo{font-size:21px;font-weight:bold;color:#55d6a5}
+.sub{color:#93a4bd;font-size:12px;margin-top:7px}
+main{max-width:950px;margin:auto;padding:20px 15px}
+.hero,.card{background:#121c2d;border:1px solid #26354d;border-radius:14px;padding:18px;margin-bottom:14px}
+.hero{background:linear-gradient(130deg,#172b3b,#142039)}
+h1{font-size:25px}
+p{color:#aab8ce;line-height:1.5}
+.tag{color:#55d6a5}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+small{color:#91a2bc}
+strong{display:block;font-size:18px;margin-top:8px}
+select,button{width:100%;padding:14px;border-radius:9px;margin-top:10px;font-size:15px}
+select{background:#17243a;color:white;border:1px solid #35445c}
+button{background:#087e61;color:white;border:0;font-weight:bold}
+.notice{background:#18263a;padding:15px;border-radius:10px;color:#aab8ce;font-size:13px;line-height:1.5}
+footer{text-align:center;color:#71829d;font-size:12px;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">⚽ FOOTBALL AI ANALYTICS PRO</div>
+<div class="sub">ПРОФЕССИОНАЛЬНАЯ ФУТБОЛЬНАЯ АНАЛИТИКА</div>
+</header>
+<main>
+<section class="hero">
+<div class="tag">PRO DARK · BETA</div>
+<h1>Футбольная аналитика нового уровня</h1>
+<p>Статистика, математические модели и анализ футбольных матчей на одной платформе.</p>
+</section>
+
+<div class="grid">
+<div class="card"><small>Покрытие</small><strong>Мировые лиги</strong></div>
+<div class="card"><small>Язык</small><strong>Русский</strong></div>
+<div class="card"><small>Платформа</small><strong>PWA Ready</strong></div>
+</div>
+
+<h2>Аналитический центр</h2>
+<div class="card">
+<label for="market">Выбери рынок:</label>
+<select id="market">
+<option>Победа / Ничья / Победа</option>
+<option>Двойной шанс</option>
+<option>Тоталы голов</option>
+<option>Обе команды забьют</option>
+<option>Форы</option>
+<option>Угловые</option>
+<option>Жёлтые карточки</option>
+<option>Первый тайм</option>
+<option>Live-аналитика</option>
+</select>
+<button onclick="showStatus()">Открыть модуль</button>
+<p id="status">Выбери рынок для анализа.</p>
+</div>
+
+<h2>Математические модели</h2>
+<div class="grid">
+<div class="card"><small>Модель голов</small><strong>Poisson</strong></div>
+<div class="card"><small>Рейтинг команд</small><strong>Elo</strong></div>
+<div class="card"><small>Статистика</small><strong>AI Analytics</strong></div>
+</div>
+
+<div class="notice">
+Это начальная версия сайта. Реальные матчи, коэффициенты и прогнозы появятся после подключения источников данных и серверной аналитики. Сейчас сайт не выдаёт выдуманные прогнозы. Аналитические оценки не гарантируют результат.
+</div>
+</main>
+<footer>FOOTBALL AI ANALYTICS PRO · 2026</footer>
+<script>
+function showStatus(){
+const market=document.getElementById('market').value;
+document.getElementById('status').textContent=
+'Модуль «'+market+'» готов к подключению источника данных.';
+}
+</script>
+</body>
+</html>
